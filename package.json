@@ -1,6 +1,6 @@
 {
   "name": "agy-powertools-mods-project-style",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Companion Mod for Agy Powertools: per-project pastel colors and emoji/PNG icons synced across sidebar conversations.",
